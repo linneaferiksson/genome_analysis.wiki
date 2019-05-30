@@ -1,5 +1,5 @@
 In order to run the methods and scripts named here, the correct modules needs to be loaded. This can be done with this command:
-> module load MODULE
+`module load MODULE`
 
 Commonly used modules for these methods are BIOINFO-TOOLS and SAMTOOLS. 
  
@@ -16,8 +16,8 @@ Trimmomatic (Bolger et al., 2014) was used to trim the reads. As an input one fo
 
 The following command was used to run Trimmomatic from the command line: 
 
->   java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -phred33 
-sel2_SRR1719266.1.fastq.gz sel2_SRR1719266.2.fastq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_forward_paired_rna_raw.fq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_forward_unpaired_rna_raw.fq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_reverse_paired_rna_raw.fq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_reverse_unpaired_rna_raw.fq.gz LEADING:17 TRAILING:17 SLIDINGWINDOW:4:15 
+`  java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -phred33 `
+`sel2_SRR1719266.1.fastq.gz sel2_SRR1719266.2.fastq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_forward_paired_rna_raw.fq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_forward_unpaired_rna_raw.fq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_reverse_paired_rna_raw.fq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_reverse_unpaired_rna_raw.fq.gz LEADING:17 TRAILING:17 SLIDINGWINDOW:4:15 `
 
 The specified parameters that was used here are: 
 * PE, specifies that paired end data is used
@@ -37,6 +37,7 @@ A script and a configuration file was created to run SOAPdenovo. The configurati
 BILD FRÅN NCBI
 
 To run SOAPdenovo this command was used:
+
 `GapCloser -b soapdenovo_wgs.config -b  output_soapdenovo.scafSeq -o output_soapdenovo.new.scafSeq -t 2 >> SOAPdenovo.log`
 
 ## GapCloser
