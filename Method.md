@@ -115,15 +115,28 @@ The output consists of several files, but the accepted_hits.bam files from the s
 ## 7. Reads count with htseq-count
 Htseq-count was then used to count how many reads maps to a gene. Unfortunately I discovered a bit too late that I had accidentally used the same accepted_hits.bam file as an input for all different developmental stages. Due to this it’s impossible to interpret if there are more differentially expressed genes in any of the developmental stages or limbs.  
 
-The command used to run htseq-count from the command line:
+
+Since my .gff file contained a fasta-part I had to remove it:
 
 `head -9231 /home/lier7407/genome_analysis/maker_outputs/sel2_NW_015504334_copy.all.gff > /home/lier7407/genome_analysis/maker_outputs/sel2_NW_015504334_nofasta.all.gff`
- 
+
+The command used to run htseq-count from the command line:
+
 `htseq-count -f bam -s no -t gene -i ID /home/lier7407/genome_analysis/7_tophat/Bam/accepted_hits.bam /home/lier7407/genome_analysis/maker_outputs/sel2_NW_015504334_nofasta.all.gff > /home/lier7407/genome_analysis/8_htseq/htseq_results.txt`
 
+The output will consist of a table with counts for each feature, which is followed by special counters. The special counters provides information on which count reads that were not counted for any feature. This table is used in the next step. 
 
-Since my .gff file contained a fasta-part I had to remove it. 
 
 ## 8. Differential expression analysis
+The last step in the differential expression part of this project was to use the R package DESeq2 to look at differential expression.
+
+I wanted to do a BLAST search for each predicted gene to identify and check if the predicted genes corresponded to any known genes. For this I would have used BLASTN to search in the nucleotide database using a nucleotide query.
+In order to automate this process I tried to created these scripts:
+
+* An R script to create table with bp start, end and length of a gene
+* A python script to create a file with the genome in one line
+* A script to run BLAST on the predicted genes
+
+Due to confusion in the lab manual and miscommunication with the TA's I skipped this step at first. The day before the deadline I found out that I had to do this step, but unfortunately I did not get this to work. This made the biological interpretation harder, since this last step would have made it easier to interpret my results. 
 
 # 9. Biological interpretation
