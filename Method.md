@@ -27,3 +27,7 @@ The specified parameters that was used here are:
 * SLIDINGWINDOW:4:15, starts scanning at the 5’ end of the read  with a 4 base window and cuts the read if the average quality within the window is less than the threshold (threshold = 15 in the paper)
 
 FastQC was then used once again to check if the quality of the manually trimmed RNA reads had an improved quality or not compared to the pretrimmed RNA. 
+
+# 2. DNA assembly
+## SOAPdenovo
+## GapCloser
