@@ -40,7 +40,11 @@ To run SOAPdenovo this command was used:
 
 
 ## GapCloser
+GapCloser was used in order to close some of the gaps found in the output from SOAPdenovo. This was done to see if the quality of the assembly would improve. The command used to run GapCloser was this:
+
 `GapCloser -b soapdenovo_wgs.config -b  output_soapdenovo.scafSeq -o output_soapdenovo.new.scafSeq -t 2 >> SOAPdenovo.log`
+
+Unfortunately GapCloser did not work in my case, and due to time constraints I had to proceed with the first output from SOAPdenovo. 
 
 # 3. Assembly evaluation
 ScafStatistics was used and:
