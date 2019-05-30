@@ -31,3 +31,10 @@ FastQC was then used once again to check if the quality of the manually trimmed 
 # 2. DNA assembly
 ## SOAPdenovo
 ## GapCloser
+
+# 3. Assembly evaluation
+ScafStatistics was used and:
+## MUMmer
+
+# Transcriptome Assembly
+## Trinity
