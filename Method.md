@@ -88,3 +88,19 @@ My pipeline:
 6. Train AUGUSTUS with the first output from SNAP (second gene predictor)
 8. Train GeneMark (last gene predictor)
 9. Run maker with evidence from SNAP, AUGUSTUS and GeneMark
+
+MAKER outputs several files, some of them are listed below: 
+*.gff contains all annotations and evidence alignments in GFF3 format.
+*.transcripts.fasta contains the transcript sequences for MAKER produced gene annotations.
+*.proteins.fasta contains the protein sequences for MAKER produced gene annotations.
+*run.log If you change settings and rerun MAKER on the same dataset, or if you are running a job on an entire genome and the system fails, this file lets MAKER know what analyses need to be deleted, rerun, or can be carried over from a previous run. One advantage of this is that rerunning MAKER is extremely fast, and your runs are virtually immune to all system failures.
+* theVoid.reference is a directory that contains raw output files from all the programs MAKER runs
+
+The most relevant file and the one that will be used further on is the *.gff file
+
+# Differential expression
+## 6. Mapping with TopHat
+## 7. HTseq
+## 8. DEseq2
+
+# 9. Biological interpretation
