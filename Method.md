@@ -73,9 +73,9 @@ Once I had the de novo genome assembly and the transcriptome assembly I could co
 The SOAPdenovo output *.scafSeq was supposed to be the input here together with the trinity.fasta file, however i didn’t get Maker2 to work with the output from SOAPdenovo so I proceeded with a subset of the reference genome as an input after some consulting with the TAs. 
 
 ## Maker2
-To do the genome annotation I used Maker2 according to the pipeline below. Maker2 is a structural annotation pipeline used to predict what genetic elements the assembled genome encodes. 
+To do the genome annotation I used MAKER2 according to the pipeline below. MAKER2 is a structural annotation pipeline used to predict what genetic elements the assembled genome encodes. 
 
-Maker does this by identifying repeats, aligning genome against ESTs and proteins, produces ab-initio gene predictions and synthesize that data automatically into gene annotations with quality values that are evidence-based. I used SNAP, Augustus and GeneMark as gene predictors, although Maker can use several gene predictors. 
+MAKER does this by identifying repeats, aligning genome against ESTs and proteins, produces ab-initio gene predictions and synthesize that data automatically into gene annotations with quality values that are evidence-based. I used SNAP, Augustus and GeneMark as gene predictors, although Maker can use several gene predictors. 
 
 My pipeline was based on this [guide](https://reslp.github.io/blog/My-MAKER-Pipeline/), but I had to do some minor alterations for it to work for me. The modified pipeline can be seen below, but for information about the exact commands that was used you can check out the linked guide above.
 
@@ -90,13 +90,14 @@ My pipeline:
 9. Run maker with evidence from SNAP, AUGUSTUS and GeneMark
 
 MAKER outputs several files, some of them are listed below: 
-*.gff contains all annotations and evidence alignments in GFF3 format.
-*.transcripts.fasta contains the transcript sequences for MAKER produced gene annotations.
-*.proteins.fasta contains the protein sequences for MAKER produced gene annotations.
-*run.log If you change settings and rerun MAKER on the same dataset, or if you are running a job on an entire genome and the system fails, this file lets MAKER know what analyses need to be deleted, rerun, or can be carried over from a previous run. One advantage of this is that rerunning MAKER is extremely fast, and your runs are virtually immune to all system failures.
-* theVoid.reference is a directory that contains raw output files from all the programs MAKER runs
 
-The most relevant file and the one that will be used further on is the *.gff file
+*.gff - all annotations and evidence alignments (GFF3 format)
+*.transcripts.fasta - Transcript sequences for MAKER produced gene annotations
+*.proteins.fasta - Protein sequences for MAKER produced gene annotations
+*run.log - Lets MAKER know what analyses need to be deleted, rerun, or can be carried over from a previous run
+* theVoid.reference - A directory that contains raw output files from all MAKER programs
+
+The most relevant file for this project and the one that will be used further on is the *.gff file.
 
 # Differential expression
 ## 6. Mapping with TopHat
