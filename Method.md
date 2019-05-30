@@ -47,8 +47,11 @@ GapCloser was used in order to close some of the gaps found in the output from S
 Unfortunately GapCloser did not work in my case, and due to time constraints I had to proceed with the first output from SOAPdenovo. 
 
 # 3. Assembly evaluation
-ScafStatistics was used and:
+The evaluation of the genome assembly with SOAPdenovo was done with one of the output files (*.scafStatistics) and with MUMmerplot. The content of the *.scafSTatistics is discussed in "Results and discussion". 
+ 
 ## MUMmer
+A MUMmerplot was created to visually assess the quality of the genome assembly. MUMmer is used to rapidly align entire genomes. NUCmer is used to align several closely related nucleotide sequences.
+I used both NUCmer and MUMmerplot to be able to compare the different assemblies. 
 
 # Transcriptome Assembly
 ## Trinity
