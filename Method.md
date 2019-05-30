@@ -101,7 +101,19 @@ The most relevant file for this project and the one that will be used further on
 
 # Differential expression
 ## 6. Mapping with TopHat
+TopHat is a read-mapping algorithm used to align RNA sequencing reads to the genome assembly, or the reference genome in my case. This algorithm does not rely on known splice sites to find exon-exon splice junctions.
+
+I ran TopHat twice:
+1. Using all paired and unpaired reads at the same time
+2. For each limb/developmental stage 
+cs15 + forelimb, cs15 + hindlimb, cs16 + forelimb, cs16 + hindlimb, cs17 + forelimb, cs17 + hindlimb
+
+To run TopHat you need Bowtie index files. These was created the first time I ran TopHat, which can be seen in the batch-script for it. The Bowtie index files were then used to run TopHat in the second batch script as well.  
+
+The output consists of several output files, but the accepted_hits.bam is the only one that will be used further on. This file contains a list of read alignments. However, the align_summary.txt provided a brief overview and confirmed that the program had ran without any errors.
+
 ## 7. Reads count with htseq-count
+
 ## 8. Differential expression analysis
 
 # 9. Biological interpretation
