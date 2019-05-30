@@ -38,6 +38,8 @@ BILD FRÅN NCBI
 
 To run SOAPdenovo this command was used:
 
+`SOAPdenovo-127 merall -s soapdenovo_wgs.config -K 49 -R -o output_soapdenovo`
+
 
 ## GapCloser
 GapCloser was used in order to close some of the gaps found in the output from SOAPdenovo. This was done to see if the quality of the assembly would improve. The command used to run GapCloser was this:
