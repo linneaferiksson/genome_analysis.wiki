@@ -52,8 +52,17 @@ Unfortunately GapCloser did not work in my case, and due to time constraints I h
 The evaluation of the genome assembly with SOAPdenovo was done with one of the output files (*.scafStatistics) and with MUMmerplot. The content of the *.scafSTatistics is discussed in "Results and discussion". 
  
 ## MUMmer
-A MUMmerplot was created to visually assess the quality of the genome assembly. MUMmer is used to rapidly align entire genomes. NUCmer is used to align several closely related nucleotide sequences.
-I used both NUCmer and MUMmerplot to be able to compare the different assemblies. 
+A MUMmerplot was created to visually assess the quality of the genome assembly. My genome assembly from SOAPdenovo was evaluated against the reference genome. MUMmer is used to rapidly align entire genomes. NUCmer is used to align several closely related nucleotide sequences.
+I used both NUCmer and MUMmerplot to be able to compare the different assemblies. The script for this can be found in my "code" folder. 
 
-# Transcriptome Assembly
+# 4. Transcriptome Assembly
+A transcriptome assembly was done to study the differential expression of the genes that could be involved in the development of the bat. True to time constraints once again, the assembly was only done on the paired end reads from Trimmomatic. 
+
 ## Trinity
+Trinity is a program that combines three independent software modules: Inchworm, Chrysalis, and Butterfly. They are applied sequentially in order to process large volumes of RNA reads. 
+
+The following command was used to run Trinity in the terminal:
+
+`Trinity --seqType fq --max_memory 10G --left /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_forward_paired_rna_raw.fq.gz --right /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_reverse_paired_rna_raw.fq.gz --CPU 2 --output /home/lier7407/genome_analysis/trinity_output`
+
+Multiple output files are produced by Trinity, but the one that's used further on in the genome annotation is the Trinity.fasta. 
