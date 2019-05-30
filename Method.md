@@ -30,6 +30,15 @@ FastQC was then used once again to check if the quality of the manually trimmed 
 
 # 2. DNA assembly
 ## SOAPdenovo
+SOAPdenovo (Luo et al., 2012) is a method for short-read assembly that was used. It builds de novo draft assemblies for human-sized genomes, and it is designed to assemble Illumina GA short reads. 
+
+A script and a configuration file was created to run SOAPdenovo. The configuration file consists of global information and contains blocks for each input library. At NCBI the sizes of the libraries could be found, which is represented in figure 1.
+
+BILD FRÅN NCBI
+
+To run SOAPdenovo this command was used:
+`GapCloser -b soapdenovo_wgs.config -b  output_soapdenovo.scafSeq -o output_soapdenovo.new.scafSeq -t 2 >> SOAPdenovo.log`
+
 ## GapCloser
 
 # 3. Assembly evaluation
