@@ -101,7 +101,7 @@ The most relevant file for this project and the one that will be used further on
 
 # Differential expression
 ## 6. Mapping with TopHat
-## 7. HTseq
-## 8. DEseq2
+## 7. Reads count with htseq-count
+## 8. Differential expression analysis
 
 # 9. Biological interpretation
