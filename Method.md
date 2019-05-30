@@ -92,8 +92,11 @@ My pipeline:
 MAKER outputs several files, some of them are listed below: 
 
 *.gff - all annotations and evidence alignments (GFF3 format)
+
 *.transcripts.fasta - Transcript sequences for MAKER produced gene annotations
+
 *.proteins.fasta - Protein sequences for MAKER produced gene annotations
+
 *run.log - Lets MAKER know what analyses need to be deleted, rerun, or can be carried over from a previous run
 
 * theVoid.reference - A directory that contains raw output files from all MAKER programs
