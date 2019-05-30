@@ -66,3 +66,23 @@ The following command was used to run Trinity in the terminal:
 `Trinity --seqType fq --max_memory 10G --left /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_forward_paired_rna_raw.fq.gz --right /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_reverse_paired_rna_raw.fq.gz --CPU 2 --output /home/lier7407/genome_analysis/trinity_output`
 
 Multiple output files are produced by Trinity, but the one that's used further on in the genome annotation is the Trinity.fasta. 
+
+# 5. Genome annotation
+Once I had the de novo genome assembly and the transcriptome assembly I could continue on to the genome annotation.
+
+The SOAPdenovo output *.scafSeq was supposed to be the input here together with the trinity.fasta file, however i didn’t get Maker2 to work with the output from SOAPdenovo so I proceeded with a subset of the reference genome as an input after some consulting with the TAs. 
+
+## Maker2
+To do the genome annotation I used Maker2 according to the pipeline below. Maker2 is a structural annotation pipeline used to predict what genetic elements the assembled genome encodes. 
+
+Maker does this by identifying repeats, aligning genome against ESTs and proteins, produces ab-initio gene predictions and synthesize that data automatically into gene annotations with quality values that are evidence-based. I used SNAP, Augustus and GeneMark as gene predictors, although Maker can use several gene predictors. 
+
+My pipeline:
+
+1. Run maker -CTL with EST evidence in the maker_opts.ctl file
+2. Train SNAP (first gene predictor) based on the results from step 1
+3. Run “maker” with the generated SNAP-file in maker_opts.ctl 
+4 & 5. Repeat step 2 and 3 - Failed
+6. Train AUGUSTUS with the first output from SNAP (second gene predictor)
+8. Train GeneMark (last gene predictor)
+9. Run maker with evidence from SNAP, AUGUSTUS and GeneMark
