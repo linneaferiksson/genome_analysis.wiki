@@ -121,6 +121,7 @@ The command used to run htseq-count from the command line:
  
 htseq-count -f bam -s no -t gene -i ID /home/lier7407/genome_analysis/7_tophat/Bam/accepted_hits.bam /home/lier7407/genome_analysis/maker_outputs/sel2_NW_015504334_nofasta.all.gff > /home/lier7407/genome_analysis/8_htseq/htseq_results.txt
 `
+
 Since my .gff file contained a fasta-part I had to remove it. 
 
 ## 8. Differential expression analysis
