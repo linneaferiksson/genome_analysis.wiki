@@ -77,8 +77,10 @@ To do the genome annotation I used Maker2 according to the pipeline below. Maker
 
 Maker does this by identifying repeats, aligning genome against ESTs and proteins, produces ab-initio gene predictions and synthesize that data automatically into gene annotations with quality values that are evidence-based. I used SNAP, Augustus and GeneMark as gene predictors, although Maker can use several gene predictors. 
 
-My pipeline:
+My pipeline was based on this [guide](https://reslp.github.io/blog/My-MAKER-Pipeline/), but I had to do some minor alterations for it to work for me. The modified pipeline can be seen below, but for information about the exact commands that was used you can check out the linked guide above.
 
+
+My pipeline:
 1. Run maker -CTL with EST evidence in the maker_opts.ctl file
 2. Train SNAP (first gene predictor) based on the results from step 1
 3. Run “maker” with the generated SNAP-file in maker_opts.ctl 
