@@ -1,18 +1,29 @@
 In order to run the methods and scripts named here, the correct modules needs to be loaded. This can be done with this command:
 > module load MODULE
 
-Commonly used modules for these methods are BIOINFO-TOOLS and SAMTOOLS.  
+Commonly used modules for these methods are BIOINFO-TOOLS and SAMTOOLS. 
+ 
+# Collection of data
 
 # 1. Preprocessing
-## FastQC
-FastQC (Andres S., 2010) was used to evaluate the quality of the reads in a quick and easy way. The dna and rna was analyzed with [these](https://github.com/linneaferiksson/genome_analysis/tree/master/code/preprocessing) scripts/lines. 
+## Quality Assessment
+FastQC (Andres S., 2010) was used to evaluate the quality of the reads in a quick and easy way. The DNA and RNA was analyzed with [these](https://github.com/linneaferiksson/genome_analysis/tree/master/code/preprocessing) scripts/lines. 
 
-## Trimmomatic
+The output from FastQC consists of multiple metrics on the quality, which I will discuss in detail on the Results and Discussion page. 
+
+## Trimming
 Trimmomatic (Bolger et al., 2014) was used to trim the reads. As an input one forward and one reverse read is needed. The output from Trimmomatic consists of four files: One forward paired, one forward unpaired, one reversed paired and one reversed unpaired. 
+
+The following command was used to run Trimmomatic from the command line: 
+
+>   java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -phred33 
+sel2_SRR1719266.1.fastq.gz sel2_SRR1719266.2.fastq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_forward_paired_rna_raw.fq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_forward_unpaired_rna_raw.fq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_reverse_paired_rna_raw.fq.gz /home/lier7407/genome_analysis/01_preprocessing/results_trimmomatic_rna_raw/output_reverse_unpaired_rna_raw.fq.gz LEADING:17 TRAILING:17 SLIDINGWINDOW:4:15 
 
 The specified parameters that was used here are: 
 * PE, specifies that paired end data is used
 * -phred33, sets the base quality encoding
 * LEADING:17, cuts bases of the start of a read if it is below a threshold quality ( threshold=17 in the paper)  
 * TRAILING:17, cuts bases of the end of a read if it is below a threshold quality ( threshold=17 in the paper)    
-* SLIDINGWINDOW:4:15, starts scanning at the 5’ end of the read  with a 4 base window and cuts the read if the average quality within the window is less than the threshold (threshold = 15 in this case)
+* SLIDINGWINDOW:4:15, starts scanning at the 5’ end of the read  with a 4 base window and cuts the read if the average quality within the window is less than the threshold (threshold = 15 in the paper)
+
+FastQC was then used once again to check if the quality of the manually trimmed RNA reads had an improved quality or not compared to the pretrimmed RNA. 
