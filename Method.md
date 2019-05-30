@@ -115,6 +115,14 @@ The output consists of several files, but the accepted_hits.bam files from the s
 ## 7. Reads count with htseq-count
 Htseq-count was then used to count how many reads maps to a gene. Unfortunately I discovered a bit too late that I had accidentally used the same accepted_hits.bam file as an input for all different developmental stages. Due to this it’s impossible to interpret if there are more differentially expressed genes in any of the developmental stages or limbs.  
 
+The command used to run htseq-count from the command line:
+
+`head -9231 /home/lier7407/genome_analysis/maker_outputs/sel2_NW_015504334_copy.all.gff > /home/lier7407/genome_analysis/maker_outputs/sel2_NW_015504334_nofasta.all.gff
+ 
+htseq-count -f bam -s no -t gene -i ID /home/lier7407/genome_analysis/7_tophat/Bam/accepted_hits.bam /home/lier7407/genome_analysis/maker_outputs/sel2_NW_015504334_nofasta.all.gff > /home/lier7407/genome_analysis/8_htseq/htseq_results.txt
+`
+Since my .gff file contained a fasta-part I had to remove it. 
+
 ## 8. Differential expression analysis
 
 # 9. Biological interpretation
