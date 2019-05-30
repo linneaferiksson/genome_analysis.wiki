@@ -38,9 +38,9 @@ BILD FRÅN NCBI
 
 To run SOAPdenovo this command was used:
 
-`GapCloser -b soapdenovo_wgs.config -b  output_soapdenovo.scafSeq -o output_soapdenovo.new.scafSeq -t 2 >> SOAPdenovo.log`
 
 ## GapCloser
+`GapCloser -b soapdenovo_wgs.config -b  output_soapdenovo.scafSeq -o output_soapdenovo.new.scafSeq -t 2 >> SOAPdenovo.log`
 
 # 3. Assembly evaluation
 ScafStatistics was used and:
