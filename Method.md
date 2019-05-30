@@ -110,9 +110,10 @@ cs15 + forelimb, cs15 + hindlimb, cs16 + forelimb, cs16 + hindlimb, cs17 + forel
 
 To run TopHat you need Bowtie index files. These was created the first time I ran TopHat, which can be seen in the batch-script for it. The Bowtie index files were then used to run TopHat in the second batch script as well.  
 
-The output consists of several output files, but the accepted_hits.bam is the only one that will be used further on. This file contains a list of read alignments. However, the align_summary.txt provided a brief overview and confirmed that the program had ran without any errors.
+The output consists of several files, but the accepted_hits.bam files from the second run are the only ones that will be used further on. These files contains a list of read alignments. However, the align_summary.txt provided a brief overview and confirmed that the program had ran without any errors.
 
 ## 7. Reads count with htseq-count
+Htseq-count was then used to count how many reads maps to a gene. Unfortunately I discovered a bit too late that I had accidentally used the same accepted_hits.bam file as an input for all different developmental stages. Due to this it’s impossible to interpret if there are more differentially expressed genes in any of the developmental stages or limbs.  
 
 ## 8. Differential expression analysis
 
