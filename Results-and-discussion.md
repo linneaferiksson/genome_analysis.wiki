@@ -97,13 +97,14 @@ Due to confusion in the lab manual (this step was described as "variable") and m
 The last step was to do a biological interpretation of my results. In the paper they found out that there is a lot of differentially expressed genes in the fore limb at all developmental stages that could affect the development of the bat wing. If i would have been able to interpret my results it might have indicated something similar to their result. 
 
 If i would continue working with this project now the next step could be:
-* redo htseq with the right input files
+* Redo htseq with the right input files
 * Try to get dseq to work
-* do another genome assembly with Spades instead of SOAP and compare the results
-* Tune the parameters in every method 
-* compare the expressed genes in hindlimb and forelimb for every developmental stage to locate differences in expression
+* Do another genome assembly with Spades instead of SOAP and compare the results
+* Tune the parameters in every method/software 
+* Do the annotation with EggNOG as well
+* Do mapping of ChIP-seq reads
+* Analyse long non-coding RNAs
+* Compare the expressed genes in hindlimb and forelimb for every developmental stage to locate differences in expression
 
 
-Some conclusions after this project is that it’s very time consuming to work with projects like this one, and that the most time consuming part is to trouble shoot. 
-
-Overall, i have learned a lot from this project even though there was a lot of problems. 
+Some conclusions after this project is that it’s very time consuming to work with projects like this, and that the most time consuming part for me was to trouble shoot. Overall, I have learned a lot from this project even though there was a lot of problems. 
