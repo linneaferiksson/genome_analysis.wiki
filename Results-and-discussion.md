@@ -47,6 +47,7 @@ After the preprocessing and the quality controls it was time to do a genome asse
 * *.scafStatistics: statistical information on the final scaffolds and contigs
 
 ## Assembly evaluation based on the output file
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/2_SOAPdenovo_outputs/scafStat.png)
 BILD PÅ SCAFSTATISTICS
 
 One way to evaluate the quality of the assembly is to check the N50-value. However, it's hard to interpret the quality with only one assembly since the N50 value needs to be compared against another assembly to assess if it is good or bad. Ideally I would have done another genome assembly, perhaps with SPAdes, and compare the outputs. In that case I would have been able to compare the N50 values from both outputs to assess the quality of both assemblies. To get a better understanding of the quality on my assembly with SOAPdenovo I compared my N50 value against the [results](https://www.ncbi.nlm.nih.gov/assembly/GCA_001595765.1?fbclid=IwAR0-04Uv6PCDJNuSSyx0nRTqJiULnzrHeN9nH_Jmehyx7Zpv7ICCOChl6go) the authors got according to NCBI. The N50 value I got is very low compared to the N50 value the authors got. Generally, a high N50 is good since it's usually considered better to have fewer and longer contigs, so this implies that the quality of my assembly can be improved. 
