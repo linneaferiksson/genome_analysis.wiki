@@ -154,5 +154,3 @@ In order to automate this process I tried to created these scripts:
 * An R script to create table with bp start, end and length of a gene
 * A python script to create a file with the genome in one line
 * A script to run BLAST on the predicted genes
-
-# 9. Biological interpretation
