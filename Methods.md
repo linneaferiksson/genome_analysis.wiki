@@ -5,6 +5,7 @@ Commonly used modules for these methods are BIOINFO-TOOLS and SAMTOOLS.
  
 # Collection of data
 
+
 # 1. Preprocessing
 ## Quality Assessment
 FastQC (Andres S., 2010) was used to evaluate the quality of the reads in a quick and easy way. The DNA and RNA was analyzed with [these](https://github.com/linneaferiksson/genome_analysis/tree/master/code/preprocessing) scripts/lines. 
