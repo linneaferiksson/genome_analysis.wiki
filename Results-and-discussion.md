@@ -43,4 +43,8 @@ A warning sign here is if the difference between A and T or C and G at each posi
 
 # Transcriptome assembly
 
-# 
+# Annotation
+
+# Differential expression analysis
+
+# Biological interpretation
