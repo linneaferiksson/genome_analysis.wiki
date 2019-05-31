@@ -1,3 +1,5 @@
+All the methods used for this project is described here. The scripts and commands used to run them are either found on this page or in "code" folder.
+
 In order to run the methods and scripts named here, the correct modules needs to be loaded. This can be done with this command:
 `module load MODULE`
 
