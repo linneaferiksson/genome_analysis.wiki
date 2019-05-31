@@ -76,5 +76,20 @@ These factors, and many more, could lead to lower quality when assembling the ge
 
 # Differential expression analysis
 
+Due to confusion in the lab manual and miscommunication with the TA's I skipped the last step (DESeq2) at first. The day before the deadline I found out that I had to do this step, but unfortunately I did not get this to work. This made the biological interpretation harder, since this last step would have made it easier to interpret my results. 
 
 # Biological interpretation
+
+The last step was to do a biological interpretation of my results. In the paper they found out that there is a lot of differentially expressed genes in the fore limb at all developmental stages that could affect the development of the bat wing. If i would have been able to interpret my results it might have indicated something similar to their result. 
+
+If i would continue working with this project now the next step could be:
+* redo htseq with the right input files
+* Try to get dseq to work
+* do another genome assembly with Spades instead of SOAP and compare the results
+* Tune the parameters in every method 
+* compare the expressed genes in hindlimb and forelimb for every developmental stage to locate differences in expression
+
+
+Some conclusions after this project is that it’s very time consuming to work with projects like this one, and that the most time consuming part is to trouble shoot. 
+
+Overall, i have learned a lot from this project even though there was a lot of problems. 
