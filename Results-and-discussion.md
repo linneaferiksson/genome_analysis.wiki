@@ -97,7 +97,7 @@ For the reads count I got the same result for all developmental stages and limbs
 
 Due to confusion in the lab manual (this step was described as "variable") and miscommunication with the TA's I skipped the last step (DESeq2) at first. The day before the deadline I found out that I had to do this step, but unfortunately I did not get this to work. This made the biological interpretation harder, since this last step would have made it easier to interpret my results. 
 
-# Biological interpretation
+# Biological interpretation and conclusion
 
 The last step was to do a biological interpretation of my results. In the paper they found out that there is a lot of differentially expressed genes in the fore limb at all developmental stages that could affect the development of the bat wing. If i would have been able to interpret my results it might have indicated something similar to their result. 
 
