@@ -17,10 +17,12 @@ The y-axis shows the quality scores where a higher score indicates a better base
 
 As we can see, the quality on the raw untrimmed RNA could be better. Trimming the data can affect the reads quality, since trimming the data removes parts of the reads with low quality while preserving longer parts with higher quality. That is why I analysed the pretrimmed RNA, and trimmed the raw RNA with Trimmomatic. 
 
-![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/pretrimmed_fastqc_rna.png)![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/trimmomatic_fastqc_rna_raw.png)
-BILD PÅ PRETRIMMED OCH PÅ BILD PÅ TRIMMED MED TRIMMOMATIC
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/pretrimmed_fastqc_rna.png)
+_Figure 2: Graph from FastQC showing the statistical quality metrics for the pretrimmed RNA data_
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/trimmomatic_fastqc_rna_raw.png)
+_Figure 3: Graph from FastQC showing the statistical quality metrics for the manually trimmed RNA data_
 
-The first graph shows the quality on the pretrimmed RNA data, and the last graph shows the quality on the data that I trimmed with Trimmomatic. As we can see the quality has improved for the manually trimmed RNA.
+Figure 2 shows the quality on the pretrimmed RNA data, and figure 3 shows the quality on the data that I trimmed with Trimmomatic. As we can see the quality has improved for the manually trimmed RNA.
 
 The improvements done by trimming with Trimmomatic:
 * Per tile sequence quality
@@ -29,8 +31,11 @@ The improvements done by trimming with Trimmomatic:
 * Per sequence GC content
 
 ## The Per base sequence content
-![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/Perbaseseqcont_pretrimmed.png)![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/Perbaseseqcont_trimmomatic.png)
-BILDER PÅ PER BASE SEQUENCE CONTENT _The top one is for the pretrimmed and the bottom one is for the manually trimmed with Trimmomatic._
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/Perbaseseqcont_pretrimmed.png)
+_Figure 4: Graph from FastQC showing the per base sequence content for the pretrimmed RNA data_
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/Perbaseseqcont_trimmomatic.png)
+_Figure 5: Graph from FastQC showing the per base sequence content for the manually trimmed RNA data_
+
 
 This provides information on the percentage of bases that is called for at each position. In a good base sequence content the proportion of the four bases should be constant and each base should be represented approximately 25% of the time. As we can see on the graph to the left, the pretrimmed RNA doesn’t live up to this requirement as good as the manually trimmed RNA to the right. 
 
