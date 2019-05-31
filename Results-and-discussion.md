@@ -56,6 +56,7 @@ We can also see that there is a high number of gaps (N) in the assembly. I tried
 ## Assembly evaluation with MUMmerplot
 I also used MUMmer to evaluate the genome assembly from SOAPdenovo against the reference genome. 
 
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/3_MUMmer/soapdenovo_assembly_validation.png)
 BILD PÅ MUMMERPLOTTEN
 Figure X. The assembled genome through SOAPdenovo comparing against the reference genome in a plot. On the x-axis we have the reference genome and on the y-axis we have the genome assembly from SOAPdenovo.
 
