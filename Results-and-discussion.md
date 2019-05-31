@@ -2,7 +2,7 @@ In here I discuss the results I got from the methods described on the "Methods" 
 
 # Preprocessing
 
-![](outputs/01_preprocessing/fastqc_rna_raw.png)
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/fastqc_rna_raw.png)
 BILD PÅ RAW RNA
 
 Here we can see a graph from FastQC on the raw untrimmed RNA data. The graph show multiple quality score statistics for each base position. 
