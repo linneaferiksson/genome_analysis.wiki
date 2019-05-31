@@ -91,8 +91,8 @@ From TopHat I got these read mapping rates:
 * CS17 forelimb: 67.9%
 * CS17 hindlimb: 68.6%
 
-The overall read mapping rate above seems to be lower than the one described  (the NCBI Miniopterus natalensis Annotation Release 100).
-
+The overall read mapping rate above seems to be lower than the one described here: https://www.ncbi.nlm.nih.gov/genome/annotation_euk/Miniopterus_natalensis/100/
+ 
 For the reads count I got the same result for all developmental stages and limbs since I accidentally used the same accepted_hits.bam input file for all different read counts. 
 
 Due to confusion in the lab manual (this step was described as "variable") and miscommunication with the TA's I skipped the last step (DESeq2) at first. The day before the deadline I found out that I had to do this step, but unfortunately I did not get this to work. This made the biological interpretation harder, since this last step would have made it easier to interpret my results. 
