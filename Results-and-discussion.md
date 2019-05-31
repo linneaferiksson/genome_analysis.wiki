@@ -17,7 +17,6 @@ The y-axis shows the quality scores where a higher score indicates a better base
 
 As we can see, the quality on the raw untrimmed RNA could be better. Trimming the data can affect the reads quality, since trimming the data removes parts of the reads with low quality while preserving longer parts with higher quality. That is why I analysed the pretrimmed RNA, and trimmed the raw RNA with Trimmomatic. 
 
-![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/pretrimmed_fastqc_rna.png)![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/trimmomatic_fastqc_rna_raw.png)
 BILD PÅ PRETRIMMED OCH PÅ BILD PÅ TRIMMED MED TRIMMOMATIC
 
 To the left we have the quality on the pretrimmed RNA data, and to the right wwe have the quality on the data that I trimmed with Trimmomatic.
