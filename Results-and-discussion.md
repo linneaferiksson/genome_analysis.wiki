@@ -19,8 +19,7 @@ As we can see, the quality on the raw untrimmed RNA could be better. Trimming th
 
 BILD PÅ PRETRIMMED OCH PÅ BILD PÅ TRIMMED MED TRIMMOMATIC
 
-To the left we have the quality on the pretrimmed RNA data, and to the right wwe have the quality on the data that I trimmed with Trimmomatic.
-As we can see the quality has improved for the manually trimmed RNA.
+The first graph shows the quality on the pretrimmed RNA data, and the last graph shows the quality on the data that I trimmed with Trimmomatic. As we can see the quality has improved for the manually trimmed RNA.
 
 The improvements done by trimming with Trimmomatic:
 * Per tile sequence quality
