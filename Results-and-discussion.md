@@ -76,7 +76,21 @@ These factors, and many more, could lead to lower quality when assembling the ge
 
 # Differential expression analysis
 
-Due to confusion in the lab manual and miscommunication with the TA's I skipped the last step (DESeq2) at first. The day before the deadline I found out that I had to do this step, but unfortunately I did not get this to work. This made the biological interpretation harder, since this last step would have made it easier to interpret my results. 
+From TopHat I got these read mapping rates:
+* CS15 forelimb:
+* CS15 hindlimb:
+* CS16 forelimb:
+* CS16 hindlimb:
+* CS17 forelimb:
+* CS17 hindlimb:
+
+ 69.5%.
+
+https://www.ncbi.nlm.nih.gov/genome/annotation_euk/Miniopterus_natalensis/100/
+
+For the reads count I got the same result for all developmental stages and limbs since I accidentally used the same accepted_hits.bam input file for all different read counts. 
+
+Due to confusion in the lab manual (this step was described as "variable") and miscommunication with the TA's I skipped the last step (DESeq2) at first. The day before the deadline I found out that I had to do this step, but unfortunately I did not get this to work. This made the biological interpretation harder, since this last step would have made it easier to interpret my results. 
 
 # Biological interpretation
 
