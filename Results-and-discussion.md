@@ -84,16 +84,14 @@ These factors, and many more, could lead to lower quality when assembling the ge
 # Differential expression analysis
 
 From TopHat I got these read mapping rates:
-* CS15 forelimb:
-* CS15 hindlimb:
-* CS16 forelimb:
-* CS16 hindlimb:
-* CS17 forelimb:
-* CS17 hindlimb:
+* CS15 forelimb: 70.2%
+* CS15 hindlimb: 66.0%
+* CS16 forelimb: 66.2%
+* CS16 hindlimb: 64.6%
+* CS17 forelimb: 67.9%
+* CS17 hindlimb: 68.6%
 
- 69.5%.
-
-https://www.ncbi.nlm.nih.gov/genome/annotation_euk/Miniopterus_natalensis/100/
+The overall read mapping rate above seems to be lower than the one described  (the NCBI Miniopterus natalensis Annotation Release 100).
 
 For the reads count I got the same result for all developmental stages and limbs since I accidentally used the same accepted_hits.bam input file for all different read counts. 
 
