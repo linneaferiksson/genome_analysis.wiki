@@ -2,14 +2,16 @@
 The aim of this project is to characterize the genetic differences causing divergence in the development of the bat forelimb and hindlimb. This has been done in the paper I’m working with, so another aim of the project is to try to recreate some parts of the results they got by using the same methods and procedures as they used. A comparison of our result against their result will tell us how likely their theory is. 
 
 The analyses I will perform in order to answer these questions, and the order in which i will perform them can be seen in the table below. The DNA and RNA assembly seems to be the most time consuming parts of this project. 
-● Reads preprocessing: trimming + quality check (before and after): Illumina - Trimmomatic
-● Genome assembly of Illumina reads: Illumina - SOAPdenovo/Spades  
-● Assembly quality assessment: Illumina - FastQC
-● Transcriptome assembly:  Illumina - RNA Trinity
-● Structural and functional annotation: Eukaryotes - Maker2
-● Differential expression analyses: Count features - Htseq
-● Biological interpretation of the results: MUMmerplot
 
+* Reads preprocessing: trimming + quality check (before and after): Illumina - Trimmomatic
+* Genome assembly of Illumina reads: Illumina - SOAPdenovo/Spades  
+* Assembly quality assessment: Illumina - FastQC
+* Transcriptome assembly:  Illumina - RNA Trinity
+* Structural and functional annotation: Eukaryotes - Maker2
+* Differential expression analyses: Count features - Htseq
+* Biological interpretation of the results: MUMmerplot
+
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/Skärmavbild%202019-05-31%20kl.%2021.21.01.png)
 
 In the time frame for this project I’ve added deadlines for the project plan and for when the different methods should be finished. 
 * 4/4 - Project planning and finish the project plan
