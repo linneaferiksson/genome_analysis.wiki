@@ -62,9 +62,17 @@ Lines or dots are plotted if the assemblies match, where red represents a forwar
 
 By looking at this plot we can tell that this assembly is not perfect. Scaling the plot differently could have made it easier to interpret it since it could have revealed more dots and perhaps a not so straight line. Right now there are some dots laying on top of each other. Redoing the genome assembly and tuning the parameters could have improved the assembly, and redoing the assembly with another software could possibly improve the assembly as well. Due to the time limit for this project it was not possible.  
 
-# Transcriptome assembly
-
 # Annotation
+
+Common problems when working with eukaryotic genomes: 
+
+* Larger and more complex than prokaryote genomes
+* Contains a lot of non-coding DNA
+* Alternative splicing
+* Contains a lot of repeats
+* Repeats longer than the read length creates gaps in de novo assemblies
+
+These factors, and many more, could lead to lower quality when assembling the genome. This affects the genome annotation, due to the "garbage in -> garbage out" principle. What I mean with this is that making a genome annotation on a poorly assembled genome most likely produces a bad genome annotation. Since my assembly could be improved, I didn't expect my annotation to be extraordinary. 
 
 # Differential expression analysis
 
