@@ -1,4 +1,4 @@
-In here I discuss the results I got from the methods described on the "Methods" page.
+In here I discuss the results I got from the methods described on the "Methods" page. All my result files can be found in my "outputs" folder. 
 
 # Preprocessing
 
