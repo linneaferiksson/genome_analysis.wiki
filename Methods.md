@@ -116,7 +116,6 @@ The output consists of several files, but the accepted_hits.bam files from the s
 ## 7. Reads count with htseq-count
 Htseq-count was then used to count how many reads maps to a gene. Unfortunately I discovered a bit too late that I had accidentally used the same accepted_hits.bam file as an input for all different developmental stages. Due to this it’s impossible to interpret if there are more differentially expressed genes in any of the developmental stages or limbs.  
 
-
 Since my .gff file contained a fasta-part I had to remove it:
 
 `head -9231 /home/lier7407/genome_analysis/maker_outputs/sel2_NW_015504334_copy.all.gff > /home/lier7407/genome_analysis/maker_outputs/sel2_NW_015504334_nofasta.all.gff`
@@ -137,7 +136,5 @@ In order to automate this process I tried to created these scripts:
 * An R script to create table with bp start, end and length of a gene
 * A python script to create a file with the genome in one line
 * A script to run BLAST on the predicted genes
-
-Due to confusion in the lab manual and miscommunication with the TA's I skipped this step at first. The day before the deadline I found out that I had to do this step, but unfortunately I did not get this to work. This made the biological interpretation harder, since this last step would have made it easier to interpret my results. 
 
 # 9. Biological interpretation
