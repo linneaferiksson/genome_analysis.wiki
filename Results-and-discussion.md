@@ -29,8 +29,8 @@ The improvements done by trimming with Trimmomatic:
 * Per sequence GC content
 
 ## The Per base sequence content
-
-BILDER PÅ PER BASE SEQUENCE CONTENT
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/Perbaseseqcont_pretrimmed.png)![](https://github.com/linneaferiksson/genome_analysis/blob/master/outputs/01_preprocessing/Perbaseseqcont_trimmomatic.png)
+BILDER PÅ PER BASE SEQUENCE CONTENT _The top one is for the pretrimmed and the bottom one is for the manually trimmed with Trimmomatic._
 
 This provides information on the percentage of bases that is called for at each position. In a good base sequence content the proportion of the four bases should be constant and each base should be represented approximately 25% of the time. As we can see on the graph to the left, the pretrimmed RNA doesn’t live up to this requirement as good as the manually trimmed RNA to the right. 
 
