@@ -53,7 +53,8 @@ SOAPdenovo (Luo et al., 2012) is a method for short-read assembly that was used.
 
 A script and a configuration file was created to run SOAPdenovo. The configuration file consists of global information and contains blocks for each input library. At NCBI the sizes of the libraries could be found, which is represented in figure 1.
 
-BILD FRÅN NCBI
+![](https://github.com/linneaferiksson/genome_analysis/blob/master/Skärmavbild%202019-05-31%20kl.%2021.23.46.png)
+_Figure 1: Screenshot from NCBI of the library sizes_
 
 To run SOAPdenovo this command was used:
 
