@@ -53,7 +53,14 @@ One way to evaluate the quality of the assembly is to check the N50-value. Howev
 We can also see that there is a high number of gaps (N) in the assembly. I tried to use GapCloser to see if that would improve the quality of my assembly, but i didn’t manage to get it to work. However, GapCloser could have improved the result since gaps caused by repeats can be solved with reads longer than the repeat and/or paired reads. Due to time constraints I had to proceed with this assembly even though the quality could have been better.
 
 ## Assembly evaluation with MUMmerplot
+I also used MUMmer to evaluate the genome assembly from SOAPdenovo against the reference genome. 
 
+BILD PÅ MUMMERPLOTTEN
+Figure X. The assembled genome through SOAPdenovo comparing against the reference genome in a plot. On the x-axis we have the reference genome and on the y-axis we have the genome assembly from SOAPdenovo.
+
+Lines or dots are plotted if the assemblies match, where red represents a forward match and blue represents a reverse match. A single red line represents perfectly identical sequences. A red dot indicates a forward match, and a blue dot indicates a reversed match.
+
+By looking at this plot we can tell that this assembly is not perfect. Scaling the plot differently could have made it easier to interpret it since it could have revealed more dots and perhaps a not so straight line. Right now there are some dots laying on top of each other. Redoing the genome assembly and tuning the parameters could have improved the assembly, and redoing the assembly with another software could possibly improve the assembly as well. Due to the time limit for this project it was not possible.  
 
 # Transcriptome assembly
 
