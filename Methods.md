@@ -4,7 +4,25 @@ In order to run the methods and scripts named here, the correct modules needs to
 Commonly used modules for these methods are BIOINFO-TOOLS and SAMTOOLS. 
  
 # Collection of data
+The raw data used in this course was provided to us students. Due to the size of the bat-genome it was not possible to run the mandatory analyses in this course during the short time frame we had. Therefore a subset of the genome was provided as well, which was was the data I used. The data consisted out of these categories:
 
+* A reference genome
+* Raw RNA data
+* Pretrimmed RNA data
+* Pretrimmed WGS data
+
+Since the main scientific purpose for this project was to analyze the genetic determinants in the development off the bat wing, the RNA data was collected from different development stages and limbs. The provided data was already divided into these groups:
+
+* CS15 + Forelimb
+* CS15 + Hindlimb
+* CS16 + Forelimb
+* CS16 + Hindlimb
+* CS17 + Forelimb
+* CS17 + Hindlimb
+
+In order to use the provided data I had to create a so called softlink from my home directory to the raw data. This was done with the following command:
+
+`ln -s /proj/g2019003/nobackup/private/Your_Project/raw_data/file ./raw_data/`
 
 # 1. Preprocessing
 ## Quality Assessment
