@@ -37,9 +37,23 @@ Another criteria is that the amount of A and T should be equal, and the same goe
 
 A warning sign here is if the difference between A and T or C and G at each position is larger than 10%. A failure has occurred if the difference between A and T or C and G exceeds 20% at any position. 
 
-# Genome assembly
+# Genome assembly evaluation
 
-# Assembly evaluation
+After the preprocessing and the quality controls it was time to do a genome assembly out of the reads with SOAPdenovo. The output files I analysed were these ones:
+
+* *.contig: contig sequences without using mate pair information
+* *.scafSeq: scaffold sequences
+* *.scafStatistics: statistical information on the final scaffolds and contigs
+
+## Assembly evaluation based on the output file
+BILD PÅ SCAFSTATISTICS
+
+One way to evaluate the quality of the assembly is to check the N50-value. However, it's hard to interpret the quality with only one assembly since the N50 value needs to be compared against another assembly to assess if it is good or bad. Ideally I would have done another genome assembly, perhaps with SPAdes, and compare the outputs. In that case I would have been able to compare the N50 values from both outputs to assess the quality of both assemblies. To get a better understanding of the quality on my assembly with SOAPdenovo I compared my N50 value against the [results](https://www.ncbi.nlm.nih.gov/assembly/GCA_001595765.1?fbclid=IwAR0-04Uv6PCDJNuSSyx0nRTqJiULnzrHeN9nH_Jmehyx7Zpv7ICCOChl6go) the authors got according to NCBI. The N50 value I got is very low compared to the N50 value the authors got. Generally, a high N50 is good since it's usually considered better to have fewer and longer contigs, so this implies that the quality of my assembly can be improved. 
+
+We can also see that there is a high number of gaps (N) in the assembly. I tried to use GapCloser to see if that would improve the quality of my assembly, but i didn’t manage to get it to work. However, GapCloser could have improved the result since gaps caused by repeats can be solved with reads longer than the repeat and/or paired reads. Due to time constraints I had to proceed with this assembly even though the quality could have been better.
+
+## Assembly evaluation with MUMmerplot
+
 
 # Transcriptome assembly
 
